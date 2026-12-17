@@ -1,0 +1,34 @@
+# Virtual Environment (สำคัญที่สุด ไม่ควรอัปขึ้น Git)
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code settings (เลือกเอาตามสะดวก: ถ้าแชร์ตั้งค่าโปรเจกต์กับทีมไม่ต้องใส่บรรทัดนี้)
+.vscode/
+
+# Environment variables & Secrets (ป้องกันรหัสผ่านหรือ API Key หลุด)
+.env
+.env.local
+
+# Build / Distribution / Packaging (เผื่อกรณีใช้ PyInstaller หรือทำ Package)
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Logs & Testing
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
